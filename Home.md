@@ -1,1 +1,1 @@
-Welcome to the xgboost wiki!
+Welcome to the XGBoost wiki!

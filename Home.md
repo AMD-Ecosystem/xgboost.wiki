@@ -18,7 +18,7 @@ XGBoost ROCm support requires a few modules, which can be initialized as,
 
 `git submodule update --init --recursive`
 
-Configure
+# Configure
 The following export may be required for some systems, and the ROCm path depends on installation,
 
 `export CMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH:/opt/rocm/lib/cmake:/opt/rocm/lib/cmake/AMDDeviceLibs/`

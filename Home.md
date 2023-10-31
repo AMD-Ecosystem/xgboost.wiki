@@ -39,8 +39,22 @@ After compilation, XGBoost can be installed as a Python package and supports a w
 1. `pip3 install .`
 
 # Use AMD GPUs
-When calling XGBoost, set the parameter `device` to `cuda` or `gpu`.
+When calling XGBoost, set the parameter `device` to `gpu` or `cuda`. Python sample,
 
-`params["device"] = "cuda"`
+```
+params = dict()
+params["device"] = "gpu"
+params["tree_method"] = "hist"
+Xy = xgboost.QuantileDMatrix(X, y)
+xgboost.train(params, Xy)
+```
 
-`params["device"] = "gpu"`
+or
+
+```
+params = dict()
+params["device"] = "cuda"
+params["tree_method"] = "hist"
+Xy = xgboost.QuantileDMatrix(X, y)
+xgboost.train(params, Xy)
+```

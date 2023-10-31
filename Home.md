@@ -15,14 +15,13 @@ XGBoost ROCm support requires a few modules, which can be initialized as,
 # Configure
 The following export may be required for some systems, and the ROCm path depends on installation,
 
-`export CMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH:/opt/rocm/lib/cmake:/opt/rocm/lib/cmake/AMDDeviceLibs/`
-
-
-
+1. `export CMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH:/opt/rocm/lib/cmake:/opt/rocm/lib/cmake/AMDDeviceLibs/`
 1. `mkdir build`
 1. `cd build`
 1. `cmake -DUSE_HIP=ON ../`
 1. or `cmake -DUSE_HIP=1 ../`
+
+The first command may be optional depending on system configure.
 
 The **USE_HIP** macro enables HIP/ROCm support. **USE_RCCL** enables RCCL. **GOOGLE_TEST** enables Google test.
 

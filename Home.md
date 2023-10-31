@@ -1,9 +1,5 @@
 Welcome to the XGBoost wiki!
 
-# Google Test
-
-If you are interested in unit tests, please install Google Test v1.12.x, not v1.13.x, as v1.13.x changed build environment, upstream XGBoost has not adopted. Google test requires libgtest-dev package.
-
 # Code
 Clone the code from our repo
 

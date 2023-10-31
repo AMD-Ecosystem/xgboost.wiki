@@ -20,6 +20,8 @@ The following export may be required for some systems, and the ROCm path depends
 1. `cd build`
 1. `cmake -DUSE_HIP=ON ../`
 1. or `cmake -DUSE_HIP=1 ../`
+1. or `cmake -DUSE_HIP=1 -DUSE_RCCL=1 ../'
+1. or `cmake -DUSE_HIP=1 -DGOOGLE_TEST=1 ../`
 
 The first command may be optional depending on system configure.
 

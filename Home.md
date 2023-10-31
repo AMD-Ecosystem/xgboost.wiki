@@ -1,5 +1,3 @@
-Welcome to the XGBoost wiki!
-
 # Code
 Clone the code from our repo
 

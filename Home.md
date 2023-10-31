@@ -37,3 +37,10 @@ After compilation, XGBoost can be installed as a Python package and supports a w
 
 1. `cd python-package/`
 1. `pip3 install .`
+
+# Use AMD GPUs
+When calling XGBoost, set the parameter `device` to `cuda` or `gpu`.
+
+`params["device"] = "cuda"`
+
+`params["device"] = "gpu"`

@@ -1,6 +1,6 @@
 # ROCm version
 
-ROCm 5.5+
+ROCm 5.5 and newer
 
 # Code
 Clone the code from our repo

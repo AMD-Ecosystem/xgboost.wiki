@@ -49,8 +49,7 @@ When calling XGBoost, set the parameter `device` to `gpu` or `cuda`. Python samp
 params = dict()
 params["device"] = "gpu"
 params["tree_method"] = "hist"
-Xy = xgboost.QuantileDMatrix(X, y)
-xgboost.train(params, Xy)
+...
 ```
 
 or
@@ -59,6 +58,5 @@ or
 params = dict()
 params["device"] = "cuda"
 params["tree_method"] = "hist"
-Xy = xgboost.QuantileDMatrix(X, y)
-xgboost.train(params, Xy)
+...
 ```

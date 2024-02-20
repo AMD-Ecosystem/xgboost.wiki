@@ -31,6 +31,8 @@ The first command may be optional depending on system configure.
 
 The **USE_HIP** macro enables HIP/ROCm support. **USE_RCCL** enables RCCL. **GOOGLE_TEST** enables Google test.
 
+apt-get install libgtest-dev libgmock-dev
+
 # Compile
 To compile, run command,
 

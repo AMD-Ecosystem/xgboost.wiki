@@ -9,7 +9,7 @@ Clone the code from our repo
 1. `cd xgboost`
 1. `git checkout master-rocm`
 
-or a tag/branch with rocm suffix, such as v2.0.1-rocm
+or a tag/branch with rocm suffix, such as release_2.0.3-rocm
 
 # Submodules
 XGBoost ROCm support requires a few modules, which can be initialized as,
